@@ -113,7 +113,7 @@ jobs:
             CFLAGS="-I/opt/homebrew/include -I/opt/homebrew/opt/llvm/include"
             CXXFLAGS="-I/opt/homebrew/include -I/opt/homebrew/opt/llvm/include"
             LDFLAGS="-L/opt/homebrew/lib -L/opt/homebrew/opt/llvm/lib -Wl,-rpath,/opt/homebrew/opt/llvm/lib"
-            MACOSX_DEPLOYMENT_TARGET=14.0
+            MACOSX_DEPLOYMENT_TARGET=15.0
 
       - uses: actions/upload-artifact@v7
         with:
